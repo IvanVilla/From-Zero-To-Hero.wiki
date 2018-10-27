@@ -1,1 +1,1 @@
-Welcome to the From-Zero-To-Hero wiki!
+Bienvenidos a la Wiki de Sendero de Héroes.
