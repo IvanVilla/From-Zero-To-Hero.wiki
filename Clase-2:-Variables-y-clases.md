@@ -58,7 +58,7 @@ Se hace de la siguiente manera:
  <operaciones>
 }
 `
-Un ejemplo para verlo mejor:
+Un ejemplo para verlo mejor teniendo en cuenta que se definen desde dentro del ámbito de la clase que sea:
 `
 public int restar(numero_1, numero_2){
  resultado = numero_2 - numero_1;
