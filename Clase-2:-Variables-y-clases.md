@@ -1,0 +1,59 @@
+# Concepto de variable
+Es algo que se puede medir y cuyo resultado se puede guardar, por ejemplo en una ficha de rol cualquiera...:
+* Nombre
+* Edad
+* Raza
+* Clase
+## Tipos básicos de variable en JAVA
+Una variable puede ser de distinto tipo, según la información que vaya a guardar en ella. Para un ordenador no es lo mismo guardar un número o un simple carácter que un largo texto, por lo que se definen varios tipos de variables en JAVA. Empezaremos a utilizar las más fáciles, y luego más adelante iremos añadiendo más a medida que las necesitemos:
+* String: la usaremos para textos, por ejemplo "Paladin" o "Hunter".
+* int: la usaremos para números enteros, por ejemplo "9" o "16".
+## Declarar (o definir) una variable en JAVA
+Es tan sencillo como poner el tiop de variable que es, y posteriormente el nombre, para poder usarla, por ejemplo el siguiente programa crea la variable numero_1, la variable numero_2, y la variable resultado, les asigna un valor y luego resta una a la otra usando el operador "-" o "resta" y la asigna a resultado:
+
+int numero_1;
+int numero_2;
+int resultado;
+numero_1=3;
+numero_2=2;
+resultado = numero_1 - numero_2;
+
+Si imprimimos la variable resultado con:
+System.out.println(resultado);
+Veremos que es 1.
+
+Es posible en JAVA asignar a la vez que se define una variable ¡incluso metiendo funciones!:
+int numero_1 = 3;
+int numero_2 = 2;
+int resultado = numero_1 - numero_2;
+System.out.println(resultado);
+## Cambiar el valor de una variable
+Además, podemos cambiar el valor de una variable cuando queramos usando el operador "=" también conocido como "asignación". En el siguiente ejemplo primero se escribirá "Klaussius" y luego "Serges". Fácil ¿no?
+String nombre = "Klaussius";
+System.out.println(nombre);
+nombre = "Serges";
+System.out.println(nombre);
+# Concepto de método (o función)
+Una función es una operación que se puede realizar y que podemos llamar en cualquier momento. Es una especie de sub-programa que se puede utilizar para manejar variables y obtener resultados. En matemáticas un ejemplo de función x=y+z, sabidos "y" y "z" obtendríamos fácilmente el valor de x. En JAVA hay que definir los métodos (las funciones) que queramos utilizar.
+## Comprender la utilidad de los métodos
+Generalmente se hace cuando hay que repetir mucho una misma operación, para no tener que estar escribiéndola constantemente. Imaginad la siguiente secuencia de la vida real:
+Agenda del día: levantarme de la cama, ir al wc, vestirme, peinarme, abrigarme, ir al trabajo.
+Dentro de "peinarme" entraría "coger el peine", "mirarme al espejo", "hacer movimientos con la mano", "comprobar resultado", "repetir hasta estar satisfecho". Imagináos tener que escribir todo esto en una agenda. ¡Vaya tostón! pues lo resumimos en "peinarme" y tan sencillo. En programación también se hace así.
+## Definir un método en JAVA
+Se hace de la siguiente manera:
+<visibilidad> <salida> <nombre de la función> (<variable 1>, <variable 2>, ...){
+ <operaciones>
+}
+Un ejemplo para verlo mejor:
+public int restar(numero_1, numero_2){
+ resultado = numero_2 - numero_1;
+ return resultado;
+}
+
+"public" indica que la función puede ser llamada desde cualquier parte del programa (veremos esto más adelante), "int" que devuelve un entero, "restar" el nombre de la función. Luego introducimos las variables numero_1 y numero_2, hacemos la oepración y devolvemos el resultado.
+
+## Llamar a una función
+Lo haríamos así, siguiendo el ejemplo anterior.
+int n1=3;
+int n2=2;
+System.out.println(resultado(restar(n1, n2));
