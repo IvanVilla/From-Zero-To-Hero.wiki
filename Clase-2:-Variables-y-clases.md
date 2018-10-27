@@ -12,12 +12,12 @@ Una variable puede ser de distinto tipo, según la información que vaya a guard
 ## Declarar (o definir) una variable en JAVA
 Es tan sencillo como poner el tiop de variable que es, y posteriormente el nombre, para poder usarla, por ejemplo el siguiente programa crea la variable numero_1, la variable numero_2, y la variable resultado, les asigna un valor y luego resta una a la otra usando el operador "-" o "resta" y la asigna a resultado:
 
-int numero_1;
-int numero_2;
-int resultado;
-numero_1=3;
-numero_2=2;
-resultado_1 = numero_1 - numero_2;
+1. int numero_1;
+1. int numero_2;
+1. int resultado;
+1. numero_1=3;
+1. numero_2=2;
+1. resultado_1 = numero_1 - numero_2;
 
 Si imprimimos la variable resultado con:
 System.out.println(resultado_1);
