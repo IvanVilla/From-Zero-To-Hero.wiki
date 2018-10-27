@@ -56,22 +56,23 @@ Se hace de la siguiente manera:
 `
 <visibilidad> <salida> <nombre de la función> (<variable 1>, <variable 2>, ...){
  <operaciones>
+ <return resultado (opcional)>
 }
 `
-Un ejemplo para verlo mejor teniendo en cuenta que se definen desde dentro del ámbito de la clase que sea:
+Un ejemplo para verlo mejor teniendo en cuenta que se definen desde dentro del ámbito de la clase que sea. Como no se pueden definir funciones dentro de funciones, la definimos fuera del ámbito de la función "main", que por cierto es el punto de arranque del programa:
 `
 public int restar(numero_1, numero_2){
  resultado = numero_2 - numero_1;
  return resultado;
 }
 `
-
+Llama la atención que numero_1 y numero_2 lo habíamos definido al principio ¿verdad? pues ahora son parámetros de la función "restar", y podemos ponerle esos nombres porque están fuera del ámbito de la función "main". Si la variable numero_1 estuviera definida para todo el ámbito de la clase, estaría prohibido para la función usar numero_1 como entrada.
 "public" indica que la función puede ser llamada desde cualquier parte del programa (veremos esto más adelante), "int" que devuelve un entero, "restar" el nombre de la función. Luego introducimos las variables numero_1 y numero_2, hacemos la oepración y devolvemos el resultado.
 
 ## Llamar a una función
-Lo haríamos así, siguiendo el ejemplo anterior.
+Lo haríamos así:
 `
-int n1=3;
-int n2=2;
-System.out.println(resultado(restar(n1, n2));
+int numero_5=43;
+int numero_6=1;
+System.out.println(resultado(restar(numero_5, numero_6));
 `
