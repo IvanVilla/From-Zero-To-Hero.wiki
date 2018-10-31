@@ -1,0 +1,2 @@
+Programar las funciones en blanco que aparecen en el programa minicalculadora.
+Usad el código de: https://github.com/IvanVilla/From-Zero-To-Hero/blob/master/Java/004-MiniCalculadora/src/minicalculadora/MiniCalculadora.java
