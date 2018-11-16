@@ -76,3 +76,10 @@ int numero_5=43;
 int numero_6=1;
 System.out.println(resultado(restar(numero_5, numero_6));
 `
+# Qué es una clase
+Es algo así como un molde que contiene variables y métodos. Por ejemplo: un coche en un juego simple tendría como variables por ejemplo: velocidad actual o lo que esté girado el volante.
+Luego tendría el método acelerar, que incrementaría la velocidad, el frenar, que lo pararía, mover el volante a la derecha y mover el volante a la izquierda.
+
+Dentro del juego que hemos descrito no tendrían ningún valor cosas como la marcha que lleváramos o la velocidad punta del coche... pero si quisiéramos que el juego fuera más completo podríamos implementarlo en un parche posterior.
+
+Al proceso de determinar qué cosas nos interesan lo conocemos como "modelar".
